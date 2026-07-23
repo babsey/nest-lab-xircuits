@@ -7,4 +7,5 @@ python -m pip install --upgrade pip &&
 python -m venv venv &&
 source venv/$OS/activate &&
 pip install -r requirements.txt &&
+xircuits install https://github.com/babsey/xai-nest &&
 deactivate
